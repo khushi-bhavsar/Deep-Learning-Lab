@@ -1,0 +1,14 @@
+numpy
+opencv-python-headless
+matplotlib
+tensorflow[and-cuda]
+keras
+keras-hub
+Pillow
+scikit-image
+torch
+torchvision
+ultralytics
+jupyterlab
+ipykernel
+nbconvert
